@@ -20,4 +20,6 @@ npm run start
 
 The output contains HTML at the historic `.php` paths. On a static host, configure `.php` files to be served as `text/html; charset=utf-8` and the `/feed/` paths as `application/rss+xml`. The Eleventy development server already applies these content types. No PHP interpreter or database is required.
 
-The contact and WordPress comment forms retain their original fields and styles, with submission disabled. The contact form's server-side CAPTCHA is omitted in this static version.
+## Netlify contact form
+
+The contact pages submit to Netlify Forms under the name `contact`, with a hidden honeypot field for spam filtering. In the Netlify dashboard, open Forms and enable form detection, then deploy the site. Submissions will appear under the `contact` form, where email notifications can also be configured. Successful submissions redirect to the existing thank-you page. The WordPress comment forms remain disabled.
