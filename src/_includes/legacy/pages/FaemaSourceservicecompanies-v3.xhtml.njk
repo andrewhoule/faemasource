@@ -1,0 +1,465 @@
+<!DOCTYPE html>  
+<head>
+    <meta http-equiv="content-type" content="application/xhtml+xml; charset=UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Faema Source Intro Service com[any signup] </title>
+    <style type="text/css">
+    /* Take care of image borders and formatting, client hacks */
+    img { max-width: 600px; outline: none; text-decoration: none; -ms-interpolation-mode: bicubic;}
+    a img { border: none; }
+    table { border-collapse: collapse !important;}
+	  #outlook a { padding:0;}
+    .ReadMsgBody { width: 600px }
+    .ExternalClass { width: 100%; }
+    .backgroundTable { margin: 0 auto; padding: 0; width: 100% !important; }
+    table td { border-collapse: collapse; }
+    .ExternalClass * { line-height: 115%; }
+    .container-for-gmail-android { min-width: 600px; }
+
+
+    /* General styling */
+    * {
+      font-family: Helvetica, Arial, sans-serif;
+    }
+
+    body {
+      -webkit-font-smoothing: antialiased;
+      -webkit-text-size-adjust: none;
+      width: 100% !important;
+      margin:  0 !important;
+	  height: 100%;
+      color: #676767;
+    }
+
+    td {
+    font-family: Helvetica, Arial, sans-serif;
+    font-size: 14px;
+    color: #777777;
+    line-height: 21px;
+    }
+
+    a {
+      color: #676767;
+      text-decoration: none !important;
+    }
+
+    .pull-left {
+      text-align: left;
+    }
+	  
+	   .pull-left2 {
+      text-align: left;
+		   fonr-size:18px;
+    }
+
+    .pull-right {
+      text-align: right;
+    }
+
+    .header-lg,
+    .header-md,
+    .header-sm {
+    font-size: 32px;
+    font-weight: 600;
+    line-height: normal;
+    padding: 35px 0 0;
+    color: #4d4d4d;
+    }
+
+    .header-md {
+      font-size: 24px;
+    }
+
+    .header-md2 {
+      font-size: 24px;
+	text-align:left;
+		line-height:32px;
+    }
+    .header-sm {
+      padding: 5px 0;
+      font-size: 18px;
+      line-height: 1.3;
+    }
+
+    .content-padding {
+      padding: 20px 0 30px;
+    }
+
+    .mobile-header-padding-right {
+    width: 290px;
+    padding-left: 10px;
+    }
+
+    .mobile-header-padding-left {
+      width: 290px;
+      text-align: left;
+      padding-left: 10px;
+    }
+
+    .free-text {
+      width: 100% !important;
+      padding: 10px 60px 0px;
+    }
+
+    .block-rounded {
+      border-radius: 5px;
+      border: 1px solid #e5e5e5;
+      vertical-align: top;
+    }
+
+    .button {
+      padding: 10px 0;
+		widows: 260px;
+    }
+
+    .info-block {
+      padding: 0 20px;
+      width: 260px;
+    }
+
+    .block-rounded {
+      width: 260px;
+    }
+
+    .info-img {
+      width: 258px; height:258px;
+      border-radius: 5px 5px 0 0;
+    }
+
+    .force-width-gmail {
+      min-width:600px;
+      height: 0px !important;
+      line-height: 1px !important;
+      font-size: 1px !important;
+    }
+
+    .button-width {
+      width: 228px;
+    }
+
+  </style>
+    <style type="text/css" media="screen">
+    @import url(http://fonts.googleapis.com/css?family=Oxygen:400,700);
+  </style>
+    <style type="text/css" media="screen">
+    @media screen {
+      /* Thanks Outlook 2013! */
+      * {
+        font-family: 'Oxygen', 'Helvetica Neue', 'Arial', 'sans-serif' !important;
+      }
+    }
+  </style>
+    <style type="text/css" media="only screen and (max-width: 480px)">
+    /* Mobile styles */
+    @media only screen and (max-width: 480px) {
+
+      table[class*="container-for-gmail-android"] {
+        min-width: 290px !important;
+        width: 100% !important;
+      }
+
+      table[class="w320"] {
+        width: 320px !important;
+      }
+
+      img[class="force-width-gmail"] {
+        display: none !important;
+        width: 0 !important;
+        height: 0 !important;
+      }
+
+      a[class="button-width"],
+      a[class="button-mobile"] {
+        width: 248px !important;
+      }
+
+      td[class*="mobile-header-padding-left"] {
+        width: 160px !important;
+        padding-left: 0 !important;
+      }
+
+      td[class*="mobile-header-padding-right"] {
+        width: 160px !important;
+        padding-right: 0 !important;
+      }
+
+      td[class="header-lg"] {
+        font-size: 24px !important;
+        padding-bottom: 5px !important;
+      }
+
+      td[class="header-md"] {
+        font-size: 18px !important;
+        padding-bottom: 5px !important;
+      }
+
+      td[class="content-padding"] {
+        padding: 5px 0 30px !important;
+      }
+
+       td[class="button"] {
+        padding: 5px !important;
+      }
+
+      td[class*="free-text"] {
+        padding: 10px 18px 30px !important;
+      }
+
+      td[class="info-block"] {
+        display: block !important;
+        width: 280px !important;
+        padding-bottom: 40px !important;
+      }
+
+      td[class="info-img"],
+      img[class="info-img"] {
+        width: 278px !important;
+      }
+    }
+	  .myButton {
+	-moz-box-shadow:inset 0px 1px 0px 0px #a6827e;
+	-webkit-box-shadow:inset 0px 1px 0px 0px #a6827e;
+	box-shadow:inset 0px 1px 0px 0px #a6827e;
+	background:-webkit-gradient(linear, left top, left bottom, color-stop(0.05, #7d5d3b), color-stop(1, #634b30));
+	background:-moz-linear-gradient(top, #7d5d3b 5%, #634b30 100%);
+	background:-webkit-linear-gradient(top, #7d5d3b 5%, #634b30 100%);
+	background:-o-linear-gradient(top, #7d5d3b 5%, #634b30 100%);
+	background:-ms-linear-gradient(top, #7d5d3b 5%, #634b30 100%);
+	background:linear-gradient(to bottom, #7d5d3b 5%, #634b30 100%);
+	filter:progid:DXImageTransform.Microsoft.gradient(startColorstr='#7d5d3b', endColorstr='#634b30',GradientType=0);
+	background-color:#7d5d3b;
+	-moz-border-radius:6px;
+	-webkit-border-radius:6px;
+	border-radius:6px;
+	border:1px solid #54381e;
+	display:inline-block;
+	cursor:pointer;
+	color:#ffffff;
+	font-family:Arial;
+	font-size:20px;
+	padding:15px 52px;
+	text-decoration:none;
+	text-shadow:0px -2px 0px #4d3534;
+}
+.myButton:hover {
+	background:-webkit-gradient(linear, left top, left bottom, color-stop(0.05, #634b30), color-stop(1, #7d5d3b));
+	background:-moz-linear-gradient(top, #634b30 5%, #7d5d3b 100%);
+	background:-webkit-linear-gradient(top, #634b30 5%, #7d5d3b 100%);
+	background:-o-linear-gradient(top, #634b30 5%, #7d5d3b 100%);
+	background:-ms-linear-gradient(top, #634b30 5%, #7d5d3b 100%);
+	background:linear-gradient(to bottom, #634b30 5%, #7d5d3b 100%);
+	filter:progid:DXImageTransform.Microsoft.gradient(startColorstr='#634b30', endColorstr='#7d5d3b',GradientType=0);
+	background-color:#634b30;
+}
+.myButton:active {
+	position:relative;
+	top:1px;
+}
+  </style>
+  </head>
+  <body style="background-color: white;">
+    <table class="container-for-gmail-android" cellspacing="0" cellpadding="0" align="center"
+
+      width="600px !important">
+      <tbody>
+        <tr>
+          <td style="background:repeat-x url(http://s3.amazonaws.com/swu-filepicker/4E687TRe69Ld95IDWyEg_bg_top_02.jpg) #ffffff;"
+
+            align="left" width="100%" valign="top">
+            <table style="background-color:transparent" cellspacing="0" cellpadding="0"
+
+              bgcolor="#ffffff" background="Faema%20Source%20service%20companies_files/4E687TRe69Ld95IDWyEg_bg_top_02.jpg"
+
+              width="100%">
+              <tbody>
+                <tr>
+                  <td style="text-align: center; vertical-align:middle;" height="80"
+
+                    width="100%" valign="top">
+                    <!--[if gte mso 9]>
+            <v:rect xmlns:v="urn:schemas-microsoft-com:vml" fill="true" stroke="false" style="mso-width-percent:1000;height:80px; v-text-anchor:middle;">              <v:fill type="tile" src="http://s3.amazonaws.com/swu-filepicker/4E687TRe69Ld95IDWyEg_bg_top_02.jpg" color="#ffffff" />              <v:textbox inset="0,0,0,0">            <![endif]-->
+                    <center>
+                      <table class="w320" cellspacing="0" cellpadding="0" width="600">
+                        <tbody>
+                          <tr>
+                            <td class="pull-left mobile-header-padding-left" style="vertical-align: middle;">
+                              <br />
+                            </td>
+                            <td class="pull-right mobile-header-padding-right" style="color: #4d4d4d;"
+
+                              width="600"> <a href="https://twitter.com/Faema_Source"><img
+
+                                  src="Faema%20Source%20service%20companies_files/twitter.gif"
+
+                                  alt="twitter" height="47" width="44" /></a> <a
+
+                                href="https://www.facebook.com/Faema.Source/"><img
+
+                                  src="Faema%20Source%20service%20companies_files/facebook.gif"
+
+                                  alt="facebook" height="47" width="38" /></a> </td>
+                          </tr>
+                        </tbody>
+                      </table>
+                    </center>
+                    <!--[if gte mso 9]>
+              </v:textbox>            </v:rect>            <![endif]--> </td>
+                </tr>
+              </tbody>
+            </table>
+          </td>
+        </tr>
+        <tr>
+          <td style="background-color: #ffffff;" class="content-padding" align="left"
+
+            width="100%" valign="top">
+            <div></div>
+            <table class="w320" cellspacing="0" cellpadding="30" width="600">
+              <tbody>
+                <tr>
+                  <td class="header-lg">Does your company service or repair
+                    FAEMA espresso machines? </td>
+                </tr>
+                <tr>
+                  <td class="header-md2"> We would like to know if your company
+                    services Faema Machines. We want to work with people like
+                    you to keep these beautiful machines making the best
+                    espresso.</td>
+                </tr>
+                <tr>
+                  <td class="pull-left"> Faema Source is one of America's first
+                    importers of Faema Espresso Machines from Italy. Those years
+                    of experience make us experts in providing the
+                    espresso-making industry with world-class machines and
+                    grinders. In addition, we maintain one of America's largest
+                    inventories of OEM parts and accessories for a variety of
+                    brands and models. Every day, espresso machine technicians
+                    around the country rely on Faema Source for manuals, parts,
+                    and repair consultations.  </td>
+                </tr>
+                <tr>
+                  <td class="myButton"><span style="text-align: center"></span>
+                    <a href="http://bit.ly/2oTxbIk" class="myButton" style="font-size:24px;color:#ffffff;padding-top:15px;width:100%;height:100%;">
+                      <div style="background-color:darkgoldenrod; height:50px"><!--[if mso]>
+                <v:roundrect xmlns:v="urn:schemas-microsoft-com:vml" xmlns:w="urn:schemas-microsoft-com:office:word" href="http://" style="height:45px;v-text-anchor:middle;width:155px;" arcsize="15%" strokecolor="#ffffff" fillcolor="#ff6f6f">                  <w:anchorlock/>                  <center style="color:#ffffff;font-family:Helvetica, Arial, sans-serif;font-size:14px;font-weight:regular;">My Account</center>                </v:roundrect>              <![endif]-->
+                        <p style="line-height: 50px; vertical-align: middle; text-align: center;">Click
+                          to Join out list of service companies</p>
+                      </div>
+                    </a> </td>
+                </tr>
+              </tbody>
+            </table>
+          </td>
+        </tr>
+        <tr>
+          <td style="background-color: #ffffff;  border-top: 1px solid #e5e5e5; border-bottom: 1px solid #e5e5e5;"
+
+            align="center" width="100%" valign="top">
+            <center>
+              <table class="w320" cellspacing="0" cellpadding="0" width="600">
+                <tbody>
+                  <tr>
+                    <td class="content-padding">
+                      <table cellspacing="0" cellpadding="0" width="100%">
+                        <tbody>
+                          <tr>
+                            <td class="header-md"> <br />
+                            </td>
+                          </tr>
+                        </tbody>
+                      </table>
+                    </td>
+                  </tr>
+                  <tr>
+                    <td style="padding-bottom: 75px;">
+                      <table style="border-collapse:separate !important;" cellspacing="0"
+
+                        cellpadding="0" width="100%">
+                        <tbody>
+                          <tr>
+                            <td class="info-block">
+                              <table style="border-collapse:separate !important;"
+
+                                cellspacing="0" cellpadding="0" width="100%">
+                                <tbody>
+                                  <tr>
+                                    <td class="block-rounded">
+                                      <table style="width: 258px; height: 303px;"
+
+                                        cellspacing="0" cellpadding="0">
+                                        <tbody>
+                                          <tr>
+                                            <td class="info-img"> <a href=""><img
+
+                                                  src="/images/Faema-Emblema.png"
+
+                                                  alt="Emblema Espresso maker" class="info-img"
+
+                                                  height="300" width="300" /></a>
+                                            </td>
+                                          </tr>
+                                        </tbody>
+                                      </table>
+                                    </td>
+                                  </tr>
+                                </tbody>
+                              </table>
+                            </td>
+                            <td class="info-block">
+                              <table style="border-collapse:separate !important;"
+
+                                cellspacing="0" cellpadding="0" width="100%">
+                                <tbody>
+                                  <tr>
+                                    <td class="block-rounded">
+                                      <table style="width: 258px; height: 303px;"
+
+                                        cellspacing="0" cellpadding="0">
+                                        <tbody>
+                                          <tr>
+                                            <td class="info-img"> <a href=""><img
+
+                                                  class="info-img" src="/images/faema_cup_300.png"
+
+                                                  alt="img" height="300" width="300" /></a>
+                                            </td>
+                                          </tr>
+                                        </tbody>
+                                      </table>
+                                    </td>
+                                  </tr>
+                                </tbody>
+                              </table>
+                            </td>
+                          </tr>
+                        </tbody>
+                      </table>
+                    </td>
+                  </tr>
+                </tbody>
+              </table>
+            </center>
+          </td>
+        </tr>
+        <tr>
+          <td style="background-color: #ffffff; height: 100px;" align="center" width="100%"
+
+            valign="top">
+            <center>
+              <table class="w320" cellspacing="0" cellpadding="0" width="600">
+                <tbody>
+                  <tr>
+                    <td style="padding: 30px;"> <strong><a href="/">Faemasource.com</a></strong><br />
+                      ©2018 FAEMA SOURCE | JASON ENTERPRISES, INC. ALL RIGHTS
+                      RESERVED. <br />
+                    </td>
+                  </tr>
+                </tbody>
+              </table>
+            </center>
+          </td>
+        </tr>
+      </tbody>
+    </table>
+  </body>
+</html>

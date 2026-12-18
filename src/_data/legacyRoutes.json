@@ -1,0 +1,154 @@
+[
+  {
+    "output": "home.php",
+    "template": "legacy/pages/home.php.njk"
+  },
+  {
+    "output": "2017/home.php",
+    "template": "legacy/pages/home.php.njk"
+  },
+  {
+    "output": "index.html",
+    "template": "legacy/pages/home.php.njk"
+  },
+  {
+    "output": "2017/index.html",
+    "template": "legacy/pages/home.php.njk"
+  },
+  {
+    "output": "about.php",
+    "template": "legacy/pages/about.php.njk"
+  },
+  {
+    "output": "2017/about.php",
+    "template": "legacy/pages/about.php.njk"
+  },
+  {
+    "output": "faema-espresso-machines.php",
+    "template": "legacy/pages/faema-espresso-machines.php.njk"
+  },
+  {
+    "output": "2017/faema-espresso-machines.php",
+    "template": "legacy/pages/faema-espresso-machines.php.njk"
+  },
+  {
+    "output": "casadio-espresso-machines.php",
+    "template": "legacy/pages/casadio-espresso-machines.php.njk"
+  },
+  {
+    "output": "2017/casadio-espresso-machines.php",
+    "template": "legacy/pages/casadio-espresso-machines.php.njk"
+  },
+  {
+    "output": "casadio-grinders.php",
+    "template": "legacy/pages/casadio-grinders.php.njk"
+  },
+  {
+    "output": "2017/casadio-grinders.php",
+    "template": "legacy/pages/casadio-grinders.php.njk"
+  },
+  {
+    "output": "water-treatment.php",
+    "template": "legacy/pages/water-treatment.php.njk"
+  },
+  {
+    "output": "2017/water-treatment.php",
+    "template": "legacy/pages/water-treatment.php.njk"
+  },
+  {
+    "output": "manuals-parts.php",
+    "template": "legacy/pages/manuals-parts.php.njk"
+  },
+  {
+    "output": "2017/manuals-parts.php",
+    "template": "legacy/pages/manuals-parts.php.njk"
+  },
+  {
+    "output": "contactus-doubleform.php",
+    "template": "legacy/pages/contactus-doubleform.php.njk"
+  },
+  {
+    "output": "2017/contactus-doubleform.php",
+    "template": "legacy/pages/contactus-doubleform.php.njk"
+  },
+  {
+    "output": "thank-you.php",
+    "template": "legacy/pages/thank-you.php.njk"
+  },
+  {
+    "output": "2017/thank-you.php",
+    "template": "legacy/pages/thank-you.php.njk"
+  },
+  {
+    "output": "error.php",
+    "template": "legacy/pages/error.php.njk"
+  },
+  {
+    "output": "2017/error.php",
+    "template": "legacy/pages/error.php.njk"
+  },
+  {
+    "output": "FAQ.html",
+    "template": "legacy/pages/FAQ.html.njk"
+  },
+  {
+    "output": "2017/FAQ.html",
+    "template": "legacy/pages/FAQ.html.njk"
+  },
+  {
+    "output": "FaemaSourceservicecompanies-v3.xhtml",
+    "template": "legacy/pages/FaemaSourceservicecompanies-v3.xhtml.njk"
+  },
+  {
+    "output": "2017/FaemaSourceservicecompanies-v3.xhtml",
+    "template": "legacy/pages/FaemaSourceservicecompanies-v3.xhtml.njk"
+  },
+  {
+    "output": "blog-detail.html",
+    "template": "legacy/pages/blog-detail.html.njk"
+  },
+  {
+    "output": "2017/blog-detail.html",
+    "template": "legacy/pages/blog-detail.html.njk"
+  },
+  {
+    "output": "blog-listing.html",
+    "template": "legacy/pages/blog-listing.html.njk"
+  },
+  {
+    "output": "2017/blog-listing.html",
+    "template": "legacy/pages/blog-listing.html.njk"
+  },
+  {
+    "output": "comming-soon.html",
+    "template": "legacy/pages/comming-soon.html.njk"
+  },
+  {
+    "output": "2017/comming-soon.html",
+    "template": "legacy/pages/comming-soon.html.njk"
+  },
+  {
+    "output": "faema.html",
+    "template": "legacy/pages/faema.html.njk"
+  },
+  {
+    "output": "2017/faema.html",
+    "template": "legacy/pages/faema.html.njk"
+  },
+  {
+    "output": "thank-you.html",
+    "template": "legacy/pages/thank-you.html.njk"
+  },
+  {
+    "output": "2017/thank-you.html",
+    "template": "legacy/pages/thank-you.html.njk"
+  },
+  {
+    "output": "what-we-offer.html",
+    "template": "legacy/pages/what-we-offer.html.njk"
+  },
+  {
+    "output": "2017/what-we-offer.html",
+    "template": "legacy/pages/what-we-offer.html.njk"
+  }
+]

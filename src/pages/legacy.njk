@@ -1,0 +1,9 @@
+---
+pagination:
+  data: legacyRoutes
+  size: 1
+  alias: route
+permalink: "{{ route.output }}"
+eleventyExcludeFromCollections: true
+---
+{% include route.template %}

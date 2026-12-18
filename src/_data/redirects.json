@@ -1,0 +1,50 @@
+[
+  {
+    "output": "faema-espresso-machines/index.html",
+    "destination": "/faema-espresso-machines.php"
+  },
+  {
+    "output": "grinders/index.html",
+    "destination": "/casadio-grinders.php"
+  },
+  {
+    "output": "spare-parts/index.html",
+    "destination": "/2017/home.php"
+  },
+  {
+    "output": "about-us/index.html",
+    "destination": "/2017/about.php"
+  },
+  {
+    "output": "2017/manuals/index.html",
+    "destination": "/2017/manuals-parts.php"
+  },
+  {
+    "output": "Pages/staff.html",
+    "destination": "/2017/home.php"
+  },
+  {
+    "output": "contactus.php",
+    "destination": "/news/contact/"
+  },
+  {
+    "output": "2017/contactus.php",
+    "destination": "/news/contact/"
+  },
+  {
+    "output": "index.php",
+    "destination": "/2017/home.php"
+  },
+  {
+    "output": "faema-espresso-machines.phpcasadio-dieci-a2/casadio-espresso-machines/index.html",
+    "destination": "/2017/home.php"
+  },
+  {
+    "output": "2017/home.phpcasadio-venti-a2/index.html",
+    "destination": "/2017/casadio-espresso-machines.php"
+  },
+  {
+    "output": "faema-espresso-machines.phptraditional/index.html",
+    "destination": "/2017/faema-espresso-machines.php"
+  }
+]
